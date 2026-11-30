@@ -6,7 +6,7 @@ const basePackage = require('../package.json')
 // 필요한 필드만 추출
 const distPackage = {
   name: "@ibsheet/react",
-  description: "React data grid component: the official wrapper for the IBsheet 8 JavaScript data grid",
+  description: "React data grid component: the official wrapper for the IB Sheet8 JavaScript data grid",
   version: basePackage.version,
   license: basePackage.license,
   author: "IB Leaders <support@ibleaders.co.kr>",
