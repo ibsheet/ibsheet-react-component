@@ -15,7 +15,7 @@ export default defineConfig({
     outDir: 'dist/ibsheet-react',
     sourcemap: false,
     rollupOptions: {
-      external: ['react', 'react-dom'],
+      external: [/^react(\/|$)/, /^react-dom(\/|$)/],
       output: [
         {
           format: 'es',
